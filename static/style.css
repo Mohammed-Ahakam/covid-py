@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f7f7f7;
+}
+
+nav {
+    background: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.content {
+    margin: 30px;
+}
+
+h2 {
+    color: #333;
+}
